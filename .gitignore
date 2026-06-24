@@ -1,0 +1,68 @@
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# Python Cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+
+build/
+dist/
+*.egg-info/
+
+# VS Code
+
+.vscode/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Environment Variables
+
+.env
+
+# Logs
+
+*.log
+
+# Generated Reports
+
+*.csv
+*.pdf
+
+# Temporary Files
+
+*.tmp
+*.bak
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Matplotlib Cache
+
+.matplotlib/
+
+# PyTorch Cache
+
+.cache/
+
+# HuggingFace Cache
+
+.huggingface/
+
+# Model Downloads
+
+models/
+
+# Screenshots (optional)
+
+# screenshots/
